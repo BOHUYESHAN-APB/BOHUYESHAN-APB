@@ -9,6 +9,8 @@
 
 **A technically fluent builder who improves the tools he uses** — full-chain delivery: wet-lab execution → data curation → bioinformatics → engineering handoff. Bio × AI at the intersection, **reproducibility by default**.
 
+<p align="center"><strong>Open to 2027 roles</strong> · AI engineering / bioinformatics / agent tooling / FDE<br/>Kunming preferred · location flexible · remote / relocation negotiable · <a href="https://bohuyeshan.top/llms.txt">details</a></p>
+
 ## ⚛ Main work
 
 | Repo | What it is | Hard evidence |
