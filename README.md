@@ -58,9 +58,9 @@ If a number does not match, it is my bug — tell me.
 - [哲学思考：智能的尺度与未知](https://bohuyeshan.top/2026/10/21/2026-10-21-01-nt-ai-manifesto/)
 
 <!-- BLOG-POST-LIST:START -->
+- [谁管谁：多模型治理的角色、成本与判断权](https://bohuyeshan.top/2026/12/11/2026-12-11-01-multi-model-governance/)
+- [3–5 个窗口之后：从 DeepSeek Super-agent 到 ZETA Team](https://bohuyeshan.top/2026/12/11/2026-12-11-02-three-five-windows-zeta-team/)
 - [Fork 的勇气：Agent 时代的认知负债与判断权](https://bohuyeshan.top/2026/12/01/2026-12-01-01-fork-courage-cognitive-debt/)
-- [2035 年的毕业生：国家在修十年管道，企业在拧一年阀门](https://bohuyeshan.top/2026/11/17/2026-11-17-01-ten-year-pipeline-one-year-valve/)
-- [我们为什么总在种同一个番茄：单一品种、病毒与 AI 的边界](https://bohuyeshan.top/2026/11/16/2026-11-16-01-monoculture-and-ai/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🧭 Links
