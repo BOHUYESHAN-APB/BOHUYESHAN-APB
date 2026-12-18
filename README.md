@@ -58,9 +58,9 @@ If a number does not match, it is my bug — tell me.
 - [哲学思考：智能的尺度与未知](https://bohuyeshan.top/2026/10/21/2026-10-21-01-nt-ai-manifesto/)
 
 <!-- BLOG-POST-LIST:START -->
-- [xQc 的 AI 游戏工坊：提示词、agent 群与一场假 mocap](https://bohuyeshan.top/2026/12/15/2026-12-15-01-xqc-ai-game-workshop/)
-- [一袋米、一把火、一张审稿单：评价系统如何空转](https://bohuyeshan.top/2026/12/13/2026-12-13-01-one-bag-one-fire-one-review/)
-- [一人公司、token 中转站与孵化器：AI 中间商的三种生意](https://bohuyeshan.top/2026/12/13/2026-12-13-02-opc-token-incubator/)
+- [万物皆插件，还是先给上层建筑：Pi、DSH、OMP 与 Zeta 的四种改造入口](https://bohuyeshan.top/2026/12/18/2026-12-18-01-harness-four-customization-paths/)
+- [干净得不像人画的：AI 伪造的绘画过程为什么一眼假](https://bohuyeshan.top/2026/12/17/2026-12-17-01-ai-fake-painting-process/)
+- [JD 是 AI 写的，面试官是数字人：招聘闭环里还剩几个真人？](https://bohuyeshan.top/2026/12/17/2026-12-17-02-digital-human-interviews/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🧭 Links
