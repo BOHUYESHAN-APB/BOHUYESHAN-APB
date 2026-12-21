@@ -58,9 +58,9 @@ If a number does not match, it is my bug — tell me.
 - [哲学思考：智能的尺度与未知](https://bohuyeshan.top/2026/10/21/2026-10-21-01-nt-ai-manifesto/)
 
 <!-- BLOG-POST-LIST:START -->
-- [给中国普通大学生的一封信](https://bohuyeshan.top/2026/12/19/2026-12-19-01-astra-letter/)
-- [大人替你规划了十六年：AI、学历与一场提前到来的告别](https://bohuyeshan.top/2026/12/19/2026-12-19-02-planned-future-ai-education/)
-- [万物皆插件，还是先给上层建筑：Pi、DSH、OMP 与 Zeta 的四种改造入口](https://bohuyeshan.top/2026/12/18/2026-12-18-01-harness-four-customization-paths/)
+- [百度把 AI 卖成组织改造：Builder、Seller 与消失的中间层](https://bohuyeshan.top/2026/12/20/2026-12-20-01-baidu-smart-organization-disappearing-middle-layer/)
+- [Model × Harness × Agent OS：AI 产品到底由什么组成](https://bohuyeshan.top/2026/12/20/2026-12-20-02-model-harness-agent-os/)
+- [AI 不淘汰人，会用 AI 的人淘汰人：从手斧到 GPU](https://bohuyeshan.top/2026/09/17/2026-09-17-01-ai-wont-replace-you/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🧭 Links
